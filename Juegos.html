@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Juegos y series favoritas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header {
+            padding: 30px;
+            background: #1673d1;
+            color: white;
+            text-align: center;
+        }
+
+        .tarjetas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        article {
+            flex: 1 1 300px;
+            padding: 15px;
+            background: white;
+        }
+
+        article img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        footer {
+            padding: 15px;
+            background: #666;
+            color: white;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Juegos y anime</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu-principal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Juegos.html" aria-current="page">Juegos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="carrusel.html">Carrusel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Contactos.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="formulario.html">Formulario</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header>
+            <h1>Juegos y series favoritas</h1>
+            <p>Un poco más sobre cada uno de estos mundos.</p>
+        </header>
+
+        <h2>Mi selección</h2>
+        <p>Dos propuestas diferentes para jugar y explorar.</p>
+
+        <div class="tarjetas">
+            <article>
+                <img src="img/valorant.png" alt="Agentes y escenario de VALORANT">
+                <h3>VALORANT</h3>
+                <p>Un shooter táctico por equipos en el que la estrategia, la precisión y las habilidades de cada agente pueden cambiar el resultado de una ronda.</p>
+                <a href="https://playvalorant.com/es-es/" target="_blank" rel="noopener noreferrer">Más información</a>
+            </article>
+            <article>
+                <img src="img/Minecraft.png" alt="Construcción y paisaje de Minecraft">
+                <h3>Minecraft</h3>
+                <p>Un juego de mundo abierto donde puedes explorar, reunir materiales y construir lo que imagines, ya sea en solitario o con amigos.</p>
+                <a href="https://www.minecraft.net/es-es" target="_blank" rel="noopener noreferrer">Más información</a>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p><a href="Contactos.html">Ponte en contacto</a></p>
+        <p>© 2026 Institut Barres i Ones</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
